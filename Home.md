@@ -8,3 +8,5 @@ This Wiki is intended to facilitate sharing of developers' know-how that might b
 - code linting with [pylint](https://pylint.org) and [nbqa](https://nbqa.readthedocs.io)
 - code formatting with [black](https://github.com/psf/black) and [isort](https://github.com/PyCQA/isort) using [pre-commit](https://pre-commit.com) hooks
 - employment of [Numba](https://numba.org) JIT (PySDM and PyMPDATA only) 
+
+The hints are provided in a FAQ-style entries and grouped by the tool concerned -- see menu to the right.
