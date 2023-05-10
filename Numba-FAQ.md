@@ -1,6 +1,9 @@
 > _**How to profile Numba code?**_
 
-We do not know!
+We do not know!   
+Related StackOverflow questions:
+- https://stackoverflow.com/questions/54545511/using-line-profiler-with-numba-jitted-functions
+- https://stackoverflow.com/questions/55213687/python-how-to-profile-code-written-with-numba-njit-decorators
 
 > _**How to disable the JIT compilation?**_
 
