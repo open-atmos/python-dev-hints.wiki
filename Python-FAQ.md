@@ -8,4 +8,4 @@ Use `python -We` wherever you'd normally use just `python` (similarily `pytest -
 pip install -e XXX
 pip install -e XXX-examples
 ```
-(the `-e` option is crucial as it makes `pip` merely link to the code directory instead of copying the files to a local package folder)
+(the `-e` option is crucial as it makes `pip` merely link to the code directory instead of copying files to a local package dir)
