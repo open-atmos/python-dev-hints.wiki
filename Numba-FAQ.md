@@ -11,3 +11,9 @@ Set the `NUMBA_DISABLE_JIT` env var to `1`, e.g. a good starting point for debug
 ```
 NUMBA_DISABLE_JIT=1 pytest -We tests
 ```
+> _**How to speed JIT-compilation up?**_
+
+Setting the `NUMBA_OPT` to `1` (instead of the default of 3) disables some time-consuming compile-time optimisations (hence potentially has a run-time trade-off, see https://numba.pydata.org/numba-doc/0.17.0/reference/envvars.html#envvar-NUMBA_OPT), worth considering when running tests, i.e.:
+```
+NUMBA_OPT=1 pytest -We tests
+```
