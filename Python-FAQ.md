@@ -9,3 +9,12 @@ pip install -e XXX
 pip install -e XXX-examples
 ```
 (the `-e` option is crucial as it makes `pip` merely link to the code directory instead of copying files to a local package dir)
+
+> _**Why the notebooks are not included in examples packages**_
+
+Jupyter writes to ipynb files which would modify package files and leave traces of previous executions.
+
+> _**Why do we package examples on PyPI (even though the notebooks are not part of the wheels)?**_
+
+First, we need it for smoke tests.
+Second, we need it for running example notebooks on Colab where no cloning of the repo is done (just the notebook is retrieved from the repo by Colab).
